@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTIN Validation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="public-header">
+    <div class="container public-nav">
+      <div class="brand" style="margin:0;">
+        <span class="brand-badge">PM</span>
+        <div>GTIN Validation</div>
+      </div>
+      <a class="btn btn-outline" href="public-products.html">Back to Products</a>
+    </div>
+  </header>
+
+  <main class="container" style="padding:1rem 0 2rem;">
+    <section class="hero">
+      <h1>Batch GTIN Validator</h1>
+      <p class="helper" style="margin:0;">Paste multiple GTIN codes (one per line) to validate format and registration status.</p>
+    </section>
+
+    <section class="layout-2" style="align-items:start;grid-template-columns:1.4fr 1fr;">
+      <article class="card">
+        <form>
+          <div class="form-group">
+            <label for="gtin-list">GTIN Input</label>
+            <textarea id="gtin-list" placeholder="0891234500019&#10;0891234500026&#10;0891234501999"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Validate</button>
+        </form>
+      </article>
+
+      <article class="card">
+        <h2>Result</h2>
+        <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.6rem;">
+          <li class="meta-item"><strong>0891234500019</strong> - <span style="color:var(--success);font-weight:700;">Valid</span></li>
+          <li class="meta-item"><strong>0891234500026</strong> - <span style="color:var(--success);font-weight:700;">Valid</span></li>
+          <li class="meta-item"><strong>0891234501999</strong> - <span style="color:var(--danger);font-weight:700;">Invalid</span></li>
+        </ul>
+        <div class="center-message">All valid message appears here when every entry is valid.</div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Public Products</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="public-header">
+    <div class="container public-nav">
+      <div class="brand" style="margin:0;">
+        <span class="brand-badge">PM</span>
+        <div>Product Directory</div>
+      </div>
+      <div class="actions">
+        <a class="btn btn-outline" href="gtin-validation.html">Validate GTIN</a>
+        <a class="btn btn-outline" href="login.html">Admin Login</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding-bottom:2rem;">
+    <section class="hero">
+      <h1>Explore Registered Products</h1>
+      <p class="helper" style="margin:0;">Search trusted products by company and category.</p>
+    </section>
+
+    <section class="filter-bar">
+      <div>
+        <label for="company-filter">Company</label>
+        <select id="company-filter">
+          <option>All Companies</option>
+          <option>Green Harvest Foods</option>
+          <option>Northern Dairy Ltd.</option>
+          <option>Atlas Beverages</option>
+        </select>
+      </div>
+      <div>
+        <label for="category-filter">Category</label>
+        <select id="category-filter">
+          <option>All Categories</option>
+          <option>Dairy Alternatives</option>
+          <option>Dairy</option>
+          <option>Supplements</option>
+        </select>
+      </div>
+      <div>
+        <label for="search">Search Product</label>
+        <input id="search" type="text" placeholder="Name or GTIN" />
+      </div>
+    </section>
+
+    <section class="product-grid">
+      <article class="product-card">
+        <div class="product-image">Image Preview</div>
+        <div class="product-content">
+          <h3><a href="product-detail.html">Organic Oat Milk</a></h3>
+          <p>Harvest Pure</p>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="product-image">Image Preview</div>
+        <div class="product-content">
+          <h3><a href="product-detail.html">Natural Almond Drink</a></h3>
+          <p>Harvest Pure</p>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="product-image">Image Preview</div>
+        <div class="product-content">
+          <h3><a href="product-detail.html">Strawberry Yogurt</a></h3>
+          <p>Northern Milk</p>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="product-image">Image Preview</div>
+        <div class="product-content">
+          <h3><a href="product-detail.html">Vanilla Protein Mix</a></h3>
+          <p>Harvest Plus</p>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="product-image">Image Preview</div>
+        <div class="product-content">
+          <h3><a href="product-detail.html">Classic Cheese Slice</a></h3>
+          <p>Northern Dairy</p>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="product-image">Image Preview</div>
+        <div class="product-content">
+          <h3><a href="product-detail.html">Energy Grain Bar</a></h3>
+          <p>Atlas Nutrition</p>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="product-image">Image Preview</div>
+        <div class="product-content">
+          <h3><a href="product-detail.html">Low Fat Yogurt</a></h3>
+          <p>Northern Milk</p>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="product-image">Image Preview</div>
+        <div class="product-content">
+          <h3><a href="product-detail.html">Hazelnut Drink</a></h3>
+          <p>Green Harvest Foods</p>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

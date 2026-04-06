@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Detail</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="public-header">
+    <div class="container public-nav">
+      <div class="brand" style="margin:0;">
+        <span class="brand-badge">PM</span>
+        <div>Product Directory</div>
+      </div>
+      <a class="btn btn-outline" href="public-products.html">Back to Products</a>
+    </div>
+  </header>
+
+  <main class="container" style="padding:1rem 0 2rem;">
+    <section class="layout-2" style="align-items:start;">
+      <article class="card">
+        <div class="product-image" style="height:300px;border-radius:10px;">Product Image</div>
+      </article>
+
+      <article class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+          <h1 style="margin:0;font-size:1.45rem;">Organic Oat Milk</h1>
+          <div class="lang-switch">
+            <span class="active">EN</span>
+            <span>FR</span>
+          </div>
+        </div>
+        <p style="margin:.45rem 0;color:var(--text-muted);">Green Harvest Foods</p>
+        <p class="helper" style="margin:0 0 .8rem;"><strong>GTIN:</strong> 0891234500019</p>
+        <p style="margin-top:0;">A creamy plant-based oat beverage with no added sugar, suitable for coffee, cereal, and baking.</p>
+
+        <div class="meta-list">
+          <div class="meta-item">
+            <small>Category</small>
+            Dairy Alternatives
+          </div>
+          <div class="meta-item">
+            <small>Country of Origin</small>
+            Canada
+          </div>
+          <div class="meta-item">
+            <small>Gross Weight</small>
+            1.05 kg
+          </div>
+          <div class="meta-item">
+            <small>Net Weight</small>
+            1.00 kg
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="page-section layout-2" style="align-items:start;">
+      <article class="card">
+        <div class="section-head">
+          <h2>Reviews</h2>
+          <span class="badge badge-muted">37 ratings</span>
+        </div>
+        <p style="margin:0 0 .8rem;">Average Rating: <strong>4.4 / 5</strong></p>
+
+        <div class="review-item">
+          <div style="display:flex;justify-content:space-between;gap:0.5rem;">
+            <strong>Rina D.</strong>
+            <span class="stars">★★★★★</span>
+          </div>
+          <p style="margin:.35rem 0 0;">Tastes fresh and light. Great in coffee.</p>
+        </div>
+        <div class="review-item">
+          <div style="display:flex;justify-content:space-between;gap:0.5rem;">
+            <strong>Marc T.</strong>
+            <span class="stars">★★★★☆</span>
+          </div>
+          <p style="margin:.35rem 0 0;">Good texture but a little pricey.</p>
+        </div>
+        <div class="review-item">
+          <div style="display:flex;justify-content:space-between;gap:0.5rem;">
+            <strong>Linda S.</strong>
+            <span class="stars">★★★★★</span>
+          </div>
+          <p style="margin:.35rem 0 0;">My favorite dairy alternative for smoothies.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Submit Review</h2>
+        <form>
+          <div class="form-group">
+            <label for="rating">Rating (1-5)</label>
+            <select id="rating">
+              <option>5 - Excellent</option>
+              <option>4 - Very Good</option>
+              <option>3 - Good</option>
+              <option>2 - Fair</option>
+              <option>1 - Poor</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="comment">Comment (max 200 chars)</label>
+            <textarea id="comment" maxlength="200" placeholder="Share your experience..."></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Submit Review</button>
+        </form>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

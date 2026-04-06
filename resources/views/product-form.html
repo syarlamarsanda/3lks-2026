@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Form - Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-badge">PM</span>
+        <div>Admin Panel</div>
+      </div>
+      <ul class="nav-list">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="companies.html">Companies</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="public-products.html">Public Website</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1>Add / Edit Product</h1>
+          <small>Fill in product and translation details</small>
+        </div>
+        <a class="btn btn-outline" href="products.html">Back to Products</a>
+      </header>
+
+      <form class="card">
+        <section class="layout-2">
+          <div>
+            <div class="form-group">
+              <label for="name-en">Name (EN)</label>
+              <input id="name-en" type="text" placeholder="Organic Oat Milk" />
+            </div>
+            <div class="form-group">
+              <label for="name-fr">Name (FR)</label>
+              <input id="name-fr" type="text" placeholder="Lait d'avoine biologique" />
+            </div>
+            <div class="form-group">
+              <label for="desc-en">Description (EN)</label>
+              <textarea id="desc-en" placeholder="Enter English description"></textarea>
+            </div>
+            <div class="form-group">
+              <label for="desc-fr">Description (FR)</label>
+              <textarea id="desc-fr" placeholder="Entrez la description en francais"></textarea>
+            </div>
+            <div class="layout-2" style="grid-template-columns: 1fr 1fr;">
+              <div class="form-group">
+                <label for="gtin">GTIN</label>
+                <input id="gtin" type="text" placeholder="0891234500019" />
+              </div>
+              <div class="form-group">
+                <label for="brand">Brand</label>
+                <input id="brand" type="text" placeholder="Harvest Pure" />
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="form-group">
+              <label for="category">Category</label>
+              <select id="category">
+                <option>Dairy Alternatives</option>
+                <option>Dairy</option>
+                <option>Supplements</option>
+                <option>Snacks</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="country">Country of Origin</label>
+              <input id="country" type="text" placeholder="Canada" />
+            </div>
+            <div class="layout-3" style="grid-template-columns:1fr 1fr 1fr;">
+              <div class="form-group">
+                <label for="gross">Gross Weight</label>
+                <input id="gross" type="text" placeholder="1.05" />
+              </div>
+              <div class="form-group">
+                <label for="net">Net Weight</label>
+                <input id="net" type="text" placeholder="1.00" />
+              </div>
+              <div class="form-group">
+                <label for="unit">Unit</label>
+                <select id="unit">
+                  <option>kg</option>
+                  <option>g</option>
+                  <option>ml</option>
+                  <option>l</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Image Upload</label>
+              <div class="upload-box">
+                Drop image here or click to browse<br />
+                <small class="helper">UI only - no file upload processing</small>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="actions" style="margin-top:1rem;">
+          <button class="btn btn-primary" type="submit">Save Product</button>
+          <button class="btn btn-outline" type="reset">Reset</button>
+        </div>
+      </form>
+    </main>
+  </div>
+</body>
+</html>
